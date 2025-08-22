@@ -1,0 +1,180 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f0f2f5;
+  color: #333;
+}
+
+header {
+  background-color: #4CAF50;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+header a {
+  color: white;
+  margin-left: 1rem;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+body {
+  background: linear-gradient(to right, #a7cadf, #a6f1df);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+  background: linear-gradient(to right, #88d9e7, #aab0be) !important;
+  margin-bottom: 40px;
+  border-bottom: 5px solid rgb(155, 165, 190);
+}
+
+.navbar-brand {
+  font-weight: bold;
+  color: rgb(44, 44, 112);
+}
+
+.heading {
+  font-weight: bold;
+  color: rgb(44, 44, 112);
+  margin-bottom: 20px;
+  margin-top: 20px;
+  animation: fadeInDown 1s ease-in-out;
+}
+.lead{
+  font-size: 1.1rem;
+  font-weight: 600;
+  font-style: italic;
+  color: #2c3e50;
+  letter-spacing: 0.6px;
+  text-transform: capitalize;
+  text-justify: auto;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Smooth fade-in effect */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+
+#img {
+  border-radius: 50%;
+  box-shadow: 0 0 20px rgba(180, 60, 200, 0.8);
+  animation: bounce 3s infinite;
+  max-width: 80%;
+}
+
+.list-group-item {
+  font-size: 1rem;
+  font-weight: 500;
+  background-color: #f3f3f3;
+  border-radius: 8px;
+  margin: 8px 0;
+  transition: transform 0.3s ease;
+  animation: slideInUp 1s ease-in-out;
+}
+
+.list-group-item:hover {
+  transform: translateX(10px);
+  background-color: rgb(139, 159, 194);
+  color: white;
+}
+
+/* Animations */
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Spacing below navbar */
+.mt-navbar {
+  margin-top: 80px;
+}
+
+@media (max-width: 768px) {
+  #img {
+    max-width: 100%;
+    margin-top: 10%;
+  }
+
+  .heading {
+    font-size: 1.5rem;
+  }
+}
+
+td div {
+  transition: transform 0.3s ease;
+}
+td div:hover {
+  transform: scale(1.2);
+  box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+.blur {
+  filter: blur(5px);
+  transition: all 0.3s ease-in-out;
+}
+
+/* dashboard */
+.mycal {
+  padding: 10px;
+}
+
+.task {
+  background: linear-gradient(to bottom , #5de7d0, #4d70b1);
+}
+
+.mycard {
+  background: #b7bbdf;
+}
+.dashimg{
+  width:50px;
+  height:50px;
+  border-radius:50%;
+}
+.stick{
+    color: rgb(27, 105, 124);
+      font-size: medium;
+      font-weight: 600;
+}
+

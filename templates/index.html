@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Habit Heatmap Tracker</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <style>
+  html, body {
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  #mainContent {
+    flex: 1; /* pushes footer to bottom */
+  }
+.welcome{
+  animation: bounce 2s infinite;
+  height:55px;
+  width:auto;
+}
+  .habits-u{
+    font-size:larger;
+    color:purple;
+    font-weight:bold;
+  }
+  footer {
+    background-color: rgb(83, 79, 79);
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin: 0; /* remove left/right/bottom margin */
+  }
+  </style>
+</head>
+<body>
+
+
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm fixed-top">
+  <div class="container-fluid">
+
+    <!-- Brand -->
+    <a class="navbar-brand fs-3 fw-bold" href="#">
+      Habit Tracker🧭
+    </a>
+
+    <!-- Right Section -->
+    <div class="ms-auto d-flex align-items-center gap-2">
+      {% if not logged_in %}
+        <!-- Login (Modal Trigger) -->
+        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#loginModal">
+          Login
+        </button>
+
+        <!-- Register -->
+        <a href="{{ url_for('show_register') }}" class="btn btn-success">
+          Register
+        </a>
+
+      {% else %}
+        <!-- Logout -->
+        <a href="/logout" class="btn btn-danger">
+          Logout
+        </a>
+
+        <!-- Home Icon -->
+        <a href="/dashboard" class="btn btn-outline-dark d-flex align-items-center  justify-content-center rounded-circle"
+           style="width: 50px; height: 50px;">
+          <i class="fa-solid fa-house fs-2"></i>
+        </a>
+      {% endif %}
+    </div>
+
+  </div>
+</nav>
+
+
+<!-- Main Content -->
+<div id="mainContent" class="container mt-5 pt-4">
+  {% if not logged_in %}
+  <div class="row align-items-center justify-content-center">
+    <div class="col-md-6 text-center mb-4">
+      <img id="img" src="/static/images/habit.jpeg" alt="Habit Tracker Image" class="img-fluid">
+    </div>
+    <div class="col-md-6">
+      <h1 class="heading">About Application</h1>
+      <p class="lead">Habit Heatmap Tracker provides structured habit management with visual heatmaps, streak tracking, progress analytics, and reminders—ensuring consistency, accountability, and measurable growth for personal productivity and lifestyle improvement.</p>
+      <h1 class="heading">Features</h1>
+     <ul class="list-group">
+  <li class="list-group-item">
+    <i class="fa-solid fa-fire text-danger me-2"></i> Highest and Current Streaks
+  </li>
+  <li class="list-group-item">
+    <i class="fa-solid fa-calendar-days text-primary me-2"></i> Colorful Calendar & Bar Graph
+  </li>
+  <li class="list-group-item">
+    <i class="fa-solid fa-plus-circle text-success me-2"></i> Add New Habits Easily
+  </li>
+  <li class="list-group-item">
+    <i class="fa-solid fa-trash text-danger me-2"></i> Delete Habits Anytime
+  </li>
+  <li class="list-group-item">
+    <i class="fa-solid fa-chart-line text-warning me-2"></i> Progress Tracking with Bars
+  </li>
+  <li class="list-group-item">
+    <i class="fa-solid fa-envelope-open-text text-info me-2"></i> Email Reminders & Alerts
+  </li>
+</ul>
+
+
+        <!-- Register goes to separate page -->
+<div class="text-center p-3 bg-warning bg-opacity-50 rounded mt-3 mb-4 shadow-sm">
+  <strong class="text-danger">
+    <i class="fa-regular fa-hand-point-right fa-beat me-2" style="font-size: 1.2rem;"></i> Note:
+  </strong>
+  <span class="text-dark fw-semibold">
+    Please complete your <b>Registration</b> before attempting to <b>Login</b> for secure account access.
+  </span>
+</div>
+
+
+</div>
+  </div>
+
+  {% else %}
+  <div class="row justify-content-center text-center">
+    <div class="col-md-8">
+     <h2 class="m-4 mt-5"  style="color:rgb(48, 58, 117);font-weight: bolder; "> <img  src="/static/images/welcomeEmogy.png" class="welcome" /> Welcome back, {{ username }}!</h2>
+
+   <p style="color: rgb(200, 36, 20);font-size: large;font-weight: 700;"> Click on the below button to mark your habit and analyse your targets </p><i class="fa-regular fa-hand-point-right fa-beat m-2" style="color: rgb(235, 100, 100);font-size: xx-large;font-weight: 500;"></i> <a href="{{ url_for('dashboard') }}" class="btn btn-primary mt-1 mb-3">Go to Dashboard</a>
+
+<form method="POST" action="/add_habit">
+  <div class="row g-1 align-items-center mb-3">
+    <!-- Habit Input (80%) -->
+    <div class="col-9">
+      <input type="text" class="form-control border-primary"
+             name="habit" placeholder="Enter a new habit..." required>
+    </div>
+
+    <!-- Target Days Input (20%) -->
+    <div class="col-3">
+      <input type="number" min="1" class="form-control border-success text-center"
+             name="target_days" placeholder="Days" required>
+    </div>
+  </div>
+
+  <!-- Add Button -->
+  <div class="d-grid">
+    <button class="btn btn-success fw-bold" type="submit">
+      Add Habit
+    </button>
+  </div>
+</form>
+
+      <div id="habitList" class="text-start">
+        <p class="text-center mt-3 habits-u fw-bold"><strong>Your Habits:</strong></p>
+        <ul class="list-group mb-4">
+          {% for habit in habits %}
+          <li class="list-group-item d-flex justify-content-between align-items-center">
+            {{ habit.name }}
+<form method="POST" action="/delete" class="d-inline">
+  <input type="hidden" name="habit_id" value="{{ habit.id }}">
+  <button class="btn btn-sm rounded-circle"
+          style="width: 40px; height: 40px;
+                 background-color: brown;  /* strong red */
+                 color: #fff;                /* white icon */
+                 display: flex; align-items: center; justify-content: center;
+                 border: none;
+                 font-size: 1.1rem;          /* bigger icon */
+                 box-shadow: 0 6px 12px rgba(0,0,0,0.35),
+                             0 10px 20px rgba(0,0,0,0.25); /* 3D shadow */">
+    <i class="fa-solid fa-trash"></i>
+  </button>
+</form>
+
+
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+ </div>
+
+  {% endif %}
+</div>
+<footer>
+  <p class="m-0">
+    Copyright @ Pushpanjali.
+    <i class="fa-solid fa-heart" style="color: #f40e3c;"></i> for CS50 Final-project
+  </p>
+</footer>
+<!-- Footer -->
+
+
+<!-- Login Modal -->
+<div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <form action="/login" method="POST">
+        <div class="modal-header">
+          <h5 class="modal-title">Login</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <input type="text" name="username" class="form-control mb-2" placeholder="Username" required>
+          <input type="password" name="password" class="form-control" placeholder="Password" required>
+        </div>
+        <div class="modal-footer">
+          <button type="submit" class="btn btn-primary">Login</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  const mainContent = document.getElementById('mainContent');
+  const loginModal = document.getElementById('loginModal');
+
+  if (loginModal && mainContent) {
+    loginModal.addEventListener('show.bs.modal', () => mainContent.classList.add('blur'));
+    loginModal.addEventListener('hidden.bs.modal', () => mainContent.classList.remove('blur'));
+  }
+</script>
+</body>
+</html>
