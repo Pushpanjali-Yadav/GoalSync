@@ -1,4 +1,4 @@
-# Habit Heatmap Tracker 🌱🔥
+# ⏱️ GoalSync – Habit Heatmap Tracker With Target Days
 
 Track habits, visualize progress, and stay consistent with a colorful heatmap and streak reminders.
 
@@ -17,31 +17,42 @@ Track habits, visualize progress, and stay consistent with a colorful heatmap an
 - [Features](#-features)
 - [Tech Stack](#-tech-stack)
 - [Project Structure](#-project-structure)
+- [Design Choices](#-Design-Choices)
 - [Live Demo](#-live-demo)
 - [Installation](#-installation-for-developers--cs50-staff)
 - [Usage](#-usage)
 - [Screenshots](#-screenshots)
+- [Future Improvements](#-Future-Improvements)
 - [Contributing](#-contributing)
-- [License](#-license)
+- [Reflections](#-Reflections)
 - [Contact](#-contact)
 
 ---
 
 ## 📖 About the Project
 
-The **Habit Heatmap Tracker** is a Flask-based web application designed to help users build positive routines.  
-It lets you track daily habits, visualize progress using a heatmap, and receive reminders when you miss streaks.
+GoalSync (Habit Heatmap Tracker) is a web application built as my CS50 Final Project. The project helps users build positive routines and stay consistent by providing an interactive calendar-style dashboard. Habits are tracked daily, with completions highlighted using a colorful heatmap, making it easy to visualize progress and streaks over time.
+
+The core idea behind GoalSync is to make habit tracking both engaging and motivating. Traditional to-do apps only provide lists, but GoalSync adds a visual element: the more consistently you complete a habit, the stronger your heatmap becomes. This reinforces positive behavior through visual progress.
+
+In addition to habit tracking, the project includes features like habit streaks, habit completion statistics (pie chart visualization), a calendar view, and automated email reminders for missed habits.
+
+This project reflects my learning journey throughout CS50x, where I applied concepts of Python, Flask, HTML, CSS, JavaScript, SQL, and Git into a real-world application.
 
 ---
 
 ## 🚀 Features
 
 - ✅ User registration & login (secure authentication)  
-- ✅ Track habits daily with a calendar view  
-- ✅ Heatmap visualization for consistency  
-- ✅ Email reminders for missed habits  
-- ✅ Progress insights & streak tracking  
-- ✅ Mobile-friendly responsive design  
+- ✅ User Registration & Login (with secure password hashing)
+- ✅ Add & Manage Habits (create daily habits to track)
+- ✅ Interactive Heatmap to visualize daily completion
+- ✅ Streak Tracking to motivate consistency
+- ✅ Calendar View of all past habits
+- ✅ Pie Chart Statistics showing completed vs missed tasks
+- ✅ Email Reminders if a user misses a habit for 3 consecutive days
+- ✅ SQLite Database Integration (auto-created on first run)
+- ✅ Mobile-Responsive Frontend (Bootstrap + custom CSS)
 
 ---
 
@@ -63,6 +74,7 @@ Habit-Heatmap-Tracker/
 ├── daily_reminder.py     # Logic for habit reminders
 ├── send_email.py         # Email sending utility
 ├── database.db           # SQLite database
+├── SS/                   # Screenshots of application
 │
 ├── templates/            # HTML templates
 │   ├── layout.html
@@ -71,13 +83,35 @@ Habit-Heatmap-Tracker/
 │   └── dashboard.html
 │
 ├── static/               # CSS, JavaScript, images
-│   ├── style.css
+│   ├── images/            # It contains all imoge and images
+│   ├── style.css 
 │   └── heatmap.js
 │
 ├── README.md             # Project documentation
 └── requirements.txt      # Dependencies
 
 ```
+
+## 💡 Design Choices
+
+### When designing GoalSync, I had to make several important decisions:
+
+1. **Database Choice**
+I chose SQLite because it is lightweight and integrates seamlessly with Flask. It also removes the need for external setup, which is convenient for local testing and grading. For future scalability, migrating to PostgreSQL or MySQL would be straightforward.
+
+2. **Frontend Framework**
+Instead of building everything from scratch, I used Bootstrap to ensure responsiveness across devices. This decision allowed me to focus more on functionality rather than raw CSS design.
+
+3. **Habit Visualization**
+For tracking, I debated between bar charts and a calendar heatmap. I settled on the GitHub-style heatmap because it conveys streaks and consistency more effectively than a traditional chart.
+
+4. **Email Reminder Logic** 
+I implemented a cron-like system (daily_reminder.py) that checks every day whether a user has missed habits for 3 days in a row. If true, send_email.py dispatches an alert. This balances motivation without overwhelming users with daily notifications.
+
+5. **User Authentication**
+I implemented Flask sessions and Werkzeug password hashing for secure authentication. While OAuth (Google login, etc.) was considered, I chose the simpler username-password model for CS50 scope.
+
+---
 
 ## 🌐 Live Demo
 
@@ -210,6 +244,20 @@ Once **GoalSync** is installed or opened in the browser, you can use it as follo
 ![Email Reminder](screenshots/email_reminder.png)
 *Automated email reminder if habits are missed for 3 consecutive days.*
 
+---
+
+## 📊 Future Improvements
+
+- Add weekly/monthly habit reports (PDF export).
+
+- Implement social features (compare progress with friends).
+
+- Add dark mode toggle.
+
+- Deploy on a production cloud service with PostgreSQL.
+
+--- 
+
 ## 🤝 Contributing
 This project was created as part of **CS50’s Final Project**.
 Contributions are welcome to improve and extend the Habit Heatmap Tracker.
@@ -223,8 +271,19 @@ To contribute:
 
 ---
 
-## 📜 License
-This project is licensed under the **MIT License** – see the [LICENSE](./LICENSE) file for details.
+## 📜 Reflections
+
+### Building GoalSync was not only about writing code but also about applying design thinking. I initially underestimated the complexity of maintaining a calendar heatmap synced with a database, but solving that taught me how to bridge frontend and backend data flow effectively.
+
+I’m especially proud of:
+
+- The heatmap implementation that dynamically updates based on user input.
+
+- The email reminder system, which required integrating Python scripts with scheduled tasks.
+
+- Writing clean, modular code (splitting logic into app.py, daily_reminder.py, and send_email.py).
+
+ *This project represents my capstone in CS50x and showcases the combination of programming, database management, and web development skills I have learned.*
 
 ---
 
@@ -233,4 +292,4 @@ This project is licensed under the **MIT License** – see the [LICENSE](./LICEN
 📧 Email: *05pushpanjali@gmail.com*
 🔗 GitHub: [Pushpanjali Yadav](https://github.com/Pushpanjali-Yadav)
 
-If you liked this project, don’t forget to ⭐ the repo!
+## If you liked this project, don’t forget to ⭐ the repo!
