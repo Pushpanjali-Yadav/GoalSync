@@ -77,7 +77,7 @@ Habit-Heatmap-Tracker/
 ├── README.md             # Project documentation
 └── requirements.txt      # Dependencies
 
----
+```
 
 ## 🌐 Live Demo
 
@@ -162,7 +162,7 @@ Once the project is installed and running, you can use it as follows:
 
 ---
 
-###Email Reminder Notification
+### Email Reminder Notification
 ![Email Reminder](screenshots/email_reminder.png)
 *Automated email reminder if habits are missed for 3 consecutive days.*
 
