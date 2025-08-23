@@ -276,9 +276,9 @@ To contribute:
 
 ## 📜 Reflections
 
-### Building GoalSync was not only about writing code but also about applying design thinking. I initially underestimated the complexity of maintaining a calendar heatmap synced with a database, but solving that taught me how to bridge frontend and backend data flow effectively.
+*Building GoalSync was not only about writing code but also about applying design thinking. I initially underestimated the complexity of maintaining a calendar heatmap synced with a database, but solving that taught me how to bridge frontend and backend data flow effectively.*
 
-I’m especially proud of:
+### I’m especially proud of:
 
 - The heatmap implementation that dynamically updates based on user input.
 
@@ -292,7 +292,9 @@ I’m especially proud of:
 
 ## 📬 Contact
 👩‍💻 **Pushpanjali Yadav**
+
 📧 Email: *05pushpanjali@gmail.com*
+
 🔗 GitHub: [Pushpanjali Yadav](https://github.com/Pushpanjali-Yadav)
 
 ## If you liked this project, don’t forget to ⭐ the repo!
