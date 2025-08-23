@@ -218,7 +218,7 @@ Once **GoalSync** is installed or opened in the browser, you can use it as follo
 ---
 
 ### 2. User Registration & Login
-![Register](SS/RLE.jpg)
+![Register](SS/RLE.png)
 *Secure user registration and login system with hashed passwords.*
 
 ---
