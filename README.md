@@ -187,7 +187,7 @@ Once **GoalSync** is installed or opened in the browser, you can use it as follo
 ---
 
 ### 4. Add & Manage Habits
-![Add Habits](SS/S4.jpg)
+![Add Habits](SS/S4.png)
 *Easily add new habits and track them over time.*
 
 ---
