@@ -101,29 +101,38 @@ If you want to run the project locally, follow these steps:
 
 ## 🎯 Usage
 
-Once the project is installed and running, you can use it as follows:
+Once **GoalSync** is installed or opened in the browser, you can use it as follows:
 
 1. **Register / Login**
    - Create a new account or log in with existing credentials.
-   - Passwords are securely hashed for safety.
+   - Passwords are securely hashed for security.
 
-2. **Add Habits**
-   - Enter daily habits (e.g., Exercise, Reading, Meditation).
-   - You can manage multiple habits.
+2. **Add Habits with Targets**
+   - Add daily habits (e.g., Exercise, Reading, Meditation) along with *target days*.
+   - Manage multiple habits easily from the dashboard.
 
 3. **Track Daily Progress**
-   - Mark habits as *completed* or *missed* each day.
-   - Progress is stored in the SQLite database.
+   - Mark habits as *completed* or leave them blank (*no color = not completed*).
+   - Different colors represent progress levels:
+     - ✅ Green → Completed  
+     - 🟡 Yellow → Partial progress (if applicable)  
+     - 🔴 Red → Missed  
 
-4. **View Heatmap Dashboard**
-   - See a colorful calendar-based heatmap of your consistency.
-   - Green = completed, Red = missed.
+4. **Heatmap Dashboard**
+   - A **calendar-based heatmap** visually tracks your consistency.
+   - Colors change based on completion for each day.
+   - Easy to identify streaks and missed days.
 
-5. **Streak Reminders**
-   - Email notifications are sent if habits are missed for 3 consecutive days (via cron job).
+5. **Streak Tracking**
+   - Displays both your **current streak** and **highest streak** for each habit.
+   - Helps you stay motivated and aim for longer streaks.
 
-6. **Visual Insights**
-   - Pie chart and progress metrics give you a snapshot of your habit journey.
+6. **Streak Reminders**
+   - Automatic email reminders are sent if you miss a habit for **3 consecutive days** (via cron job + email service).
+
+7. **Visual Insights**
+   - Pie charts and progress metrics provide a snapshot of your overall habit journey.
+   - See how close you are to reaching your target days for each habit.
 
 ---
 
@@ -133,31 +142,31 @@ Once the project is installed and running, you can use it as follows:
 ## 🖼 Screenshots
 
 ### 1. Homepage / Landing Page
-![Homepage](SS/S1.png)
+![Homepage](SS/S1E.png)
 *Clean and simple landing page introducing the Habit Heatmap Tracker.*
 
 ---
 
-### 2. User Registration & Login
-![Register](SS/s2.jpg)
+### 2. User Registration
+![Register](SS/sE2.jpg)
 *Secure user registration and login system with hashed passwords.*
 
 ---
 
 ### 2. User  Login
-![Register](SS/s3.jpg)
+![Register](SS/sE3.jpg)
 *Secure user registration and login system with hashed passwords.*
 
 ---
 
 ### 3. Dashboard – Heatmap View
-![Dashboard](SS/S6.png)
+![Dashboard](SS/SLE.png)
 *Colorful heatmap visualization showing daily habit progress.*
 
 ---
 
 ### 4. Add & Manage Habits
-![Add Habits](SS/F.jpg)
+![Add Habits](SS/FE.jpg)
 *Easily add new habits and track them over time.*
 
 ---
@@ -187,6 +196,6 @@ This project is licensed under the **MIT License** – see the [LICENSE](./LICEN
 ## 📬 Contact
 👩‍💻 **Pushpanjali Yadav**
 📧 Email: *05pushpanjali@gmail.com*
-🔗 GitHub: [your-github-username](https://github.com/your-github-username)
+🔗 GitHub: [Pushpanjali Yadav](https://github.com/Pushpanjali-Yadav)
 
 If you liked this project, don’t forget to ⭐ the repo!
