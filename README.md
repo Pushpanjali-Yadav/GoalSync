@@ -96,7 +96,38 @@ If you want to run the project locally, follow these steps:
 1. **Clone the repository**
    ```bash
    git clone https://github.com/Pushpanjali-Yadav/GoalSync.git
-   cd habit-heatmap-tracker
+   cd GoalSync
+   ```
+
+2. **Create and activate a virtual environment**
+```bash
+python -m venv venv
+# On macOS/Linux
+source venv/bin/activate
+# On Windows
+venv\Scripts\activate
+```
+
+3. **Install dependencies**
+```bash
+pip install -r requirements.txt
+```
+
+4. **Set up the database**
+
+By default, the app uses SQLite.
+
+The database file database.db will be created automatically the first time you run the app.
+
+5. **Run the Flask application**
+```bash
+flask run
+```
+**Or**
+
+```bash
+python app.py
+```
 ---
 
 ## 🎯 Usage
@@ -147,27 +178,31 @@ Once **GoalSync** is installed or opened in the browser, you can use it as follo
 
 ---
 
-### 2. User Registration
-![Register](SS/sE2.jpg)
+### 2. User Registration & Login
+![Register](SS/s2.jpg)
+
+![Register](SS/s3.jpg)
 *Secure user registration and login system with hashed passwords.*
+
+---
+
+### 4. Add & Manage Habits
+![Add Habits](SS/S4.jpg)
+*Easily add new habits and track them over time.*
+
+---
+
+### 3. Dashboard – Heatmap View
+![Dashboard](SS/S3.png)
+
+![Dashboard](SS/SLE.png)
+*Colorful heatmap visualization showing daily habit progress.*
 
 ---
 
 ### 2. User  Login
 ![Register](SS/sE3.jpg)
 *Secure user registration and login system with hashed passwords.*
-
----
-
-### 3. Dashboard – Heatmap View
-![Dashboard](SS/SLE.png)
-*Colorful heatmap visualization showing daily habit progress.*
-
----
-
-### 4. Add & Manage Habits
-![Add Habits](SS/FE.jpg)
-*Easily add new habits and track them over time.*
 
 ---
 
