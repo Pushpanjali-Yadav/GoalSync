@@ -295,6 +295,9 @@ To contribute:
 
 📧 Email: *05pushpanjali@gmail.com*
 
-🔗 GitHub: [Pushpanjali Yadav](https://github.com/Pushpanjali-Yadav)
+🔗 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Pushpanjali-Yadav) [Pushpanjali Yadav](https://github.com/Pushpanjali-Yadav)
+
+
+🔗 LinkedIn: [Pushpanjali Yadav](https://www.linkedin.com/in/pushpanjali-yadav-375a172b8/)
 
 ## If you liked this project, don’t forget to ⭐ the repo!
