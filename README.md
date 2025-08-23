@@ -24,6 +24,7 @@ Track habits, visualize progress, and stay consistent with a colorful heatmap an
 - [Contact](#contact)
 
 
+
 ---
 
 ## 📖 About the Project
@@ -53,6 +54,9 @@ It lets you track daily habits, visualize progress using a heatmap, and receive 
 ## 📂 Project Structure
 
 ```plaintext
+## 📂 Project Structure
+
+```plaintext
 Habit-Heatmap-Tracker/
 │
 ├── app.py                # Main Flask application
@@ -73,53 +77,27 @@ Habit-Heatmap-Tracker/
 ├── README.md             # Project documentation
 └── requirements.txt      # Dependencies
 
-## ⚡ Installation
-
-Follow these steps to set up the project locally:
-
-1. **Clone the repository**
-```bash
-git clone https://github.com/yourusername/habit-heatmap-tracker.git
-cd habit-heatmap-tracker
-
-python -m venv venv
-# Linux/Mac
-source venv/bin/activate
-# Windows
-venv\Scripts\activate
-
-pip install -r requirements.txt
-
-flask shell
->>> from app import db
->>> db.create_all()
->>> exit()
-
-flask run
-
-
 ---
 
-## Step 3: Fix screenshot paths
+## 🌐 Live Demo
 
-Make sure all images exist in your repo under the `SS` folder (case-sensitive!) and update paths like this:
+Check out the live version of the **Habit Heatmap Tracker** here:  
+👉 [Habit Heatmap Tracker](https://"  URL WHEN I HOSTED IT WILL SHOW HERE")
 
-```markdown
-### 1. Homepage / Landing Page
-![Homepage](SS/homepage.png)
+*(I Replace the above link with My actual deployed URL — Render, Railway, when I hosted it.)*
 
-### 2. User Registration & Login
-![Register](SS/register.png)
 
-### 3. Dashboard – Heatmap View
-![Dashboard](SS/dashboard.png)
 
-### 4. Add & Manage Habits
-![Add Habits](SS/add_habit.png)
 
-### 5. Email Reminder Notification
-![Email Reminder](SS/email_reminder.png)
+## ⚡ Installation (For Developers / CS50 Staff)
 
+If you want to run the project locally, follow these steps:
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Pushpanjali-Yadav/GoalSync.git
+   cd habit-heatmap-tracker
+---
 
 ## 🎯 Usage
 
@@ -155,7 +133,7 @@ Once the project is installed and running, you can use it as follows:
 ## 🖼 Screenshots
 
 ### 1. Homepage / Landing Page
-![Homepage](SS/habit.jpeg)
+![Homepage](/habit.jpeg)
 *Clean and simple landing page introducing the Habit Heatmap Tracker.*
 
 ---
