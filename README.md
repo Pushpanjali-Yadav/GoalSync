@@ -96,19 +96,24 @@ Habit-Heatmap-Tracker/
 
 ### When designing GoalSync, I had to make several important decisions:
 
-1. **Database Choice**
+### 1. Database Choice
+
 I chose SQLite because it is lightweight and integrates seamlessly with Flask. It also removes the need for external setup, which is convenient for local testing and grading. For future scalability, migrating to PostgreSQL or MySQL would be straightforward.
 
-2. **Frontend Framework**
+### 2. Frontend Framework
+
 Instead of building everything from scratch, I used Bootstrap to ensure responsiveness across devices. This decision allowed me to focus more on functionality rather than raw CSS design.
 
-3. **Habit Visualization**
+### 3. Habit Visualization
+
 For tracking, I debated between bar charts and a calendar heatmap. I settled on the GitHub-style heatmap because it conveys streaks and consistency more effectively than a traditional chart.
 
-4. **Email Reminder Logic** 
+### 4. Email Reminder Logic 
+
 I implemented a cron-like system (daily_reminder.py) that checks every day whether a user has missed habits for 3 days in a row. If true, send_email.py dispatches an alert. This balances motivation without overwhelming users with daily notifications.
 
-5. **User Authentication**
+### 5. User Authentication
+
 I implemented Flask sessions and Werkzeug password hashing for secure authentication. While OAuth (Google login, etc.) was considered, I chose the simpler username-password model for CS50 scope.
 
 ---
@@ -149,9 +154,9 @@ pip install -r requirements.txt
 
 4. **Set up the database**
 
-By default, the app uses SQLite.
+   By default, the app uses SQLite.
 
-The database file database.db will be created automatically the first time you run the app.
+   The database file database.db will be created automatically the first time you run the app.
 
 5. **Run the Flask application**
 ```bash
@@ -229,19 +234,17 @@ Once **GoalSync** is installed or opened in the browser, you can use it as follo
 ### 3. Dashboard – Heatmap View
 ![Dashboard](SS/S3.png)
 
-![Dashboard](SS/SLE.png)
-*Colorful heatmap visualization showing daily habit progress.*
-
 ---
 
-### 2. User  Login
-![Register](SS/sE3.jpg)
-*Secure user registration and login system with hashed passwords.*
+### 2. Task Complition visualization
+
+![Dashboard](SS/SLE.png)
+*Colorful heatmap Progress bar showing daily habit progress and heighest sticks as well as current stick.*
 
 ---
 
 ### Email Reminder Notification
-![Email Reminder](screenshots/email_reminder.png)
+![Email Reminder](SS/f.png)
 *Automated email reminder if habits are missed for 3 consecutive days.*
 
 ---
