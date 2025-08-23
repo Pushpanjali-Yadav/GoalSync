@@ -295,7 +295,7 @@ To contribute:
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](05pushpanjali@gmail.com) 05pushpanjali@gmail.com
 
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Pushpanjali-Yadav) [Pushpanjali Yadav](https://github.com/Pushpanjali-Yadav)
+[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Pushpanjali-Yadav) https://github.com/Pushpanjali-Yadav
 
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)]((https://www.linkedin.com/in/pushpanjali-yadav-375a172b8/))
