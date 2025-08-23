@@ -1,4 +1,5 @@
 # Habit Heatmap Tracker 🌱🔥
+
 Track habits, visualize progress, and stay consistent with a colorful heatmap and streak reminders.
 
 [![License](https://img.shields.io/badge/License-MIT-green)](./LICENSE)
@@ -12,48 +13,47 @@ Track habits, visualize progress, and stay consistent with a colorful heatmap an
 
 ## 📑 Table of Contents
 
-- [About the Project](#about-the-project)
-- [Features](#features)
-- [Tech Stack](#tech-stack)
-- [Project Structure](#project-structure)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Screenshots](#screenshots)
-- [Contributing](#contributing)
-- [License](#license)
-- [Contact](#contact)
-
-
+- [About the Project](#-about-the-project)
+- [Features](#-features)
+- [Tech Stack](#-tech-stack)
+- [Project Structure](#-project-structure)
+- [Live Demo](#-live-demo)
+- [Installation](#-installation-for-developers--cs50-staff)
+- [Usage](#-usage)
+- [Screenshots](#-screenshots)
+- [Contributing](#-contributing)
+- [License](#-license)
+- [Contact](#-contact)
 
 ---
 
 ## 📖 About the Project
-The **Habit Heatmap Tracker** is a Flask-based web application designed to help users build positive routines.
+
+The **Habit Heatmap Tracker** is a Flask-based web application designed to help users build positive routines.  
 It lets you track daily habits, visualize progress using a heatmap, and receive reminders when you miss streaks.
 
 ---
 
 ## 🚀 Features
-- ✅ User registration & login (secure authentication)
-- ✅ Track habits daily with a calendar view
-- ✅ Heatmap visualization for consistency
-- ✅ Email reminders for missed habits
-- ✅ Progress insights & streak tracking
-- ✅ Mobile-friendly responsive design
+
+- ✅ User registration & login (secure authentication)  
+- ✅ Track habits daily with a calendar view  
+- ✅ Heatmap visualization for consistency  
+- ✅ Email reminders for missed habits  
+- ✅ Progress insights & streak tracking  
+- ✅ Mobile-friendly responsive design  
 
 ---
 
 ## 🛠 Tech Stack
-- **Backend:** Flask, Python
-- **Frontend:** HTML, CSS, JavaScript, Bootstrap
-- **Database:** SQLite
-- **Extras:** Chart.js, Cron Jobs for reminders
+
+- **Backend:** Flask, Python  
+- **Frontend:** HTML, CSS, JavaScript, Bootstrap  
+- **Database:** SQLite  
+- **Extras:** Chart.js, Cron Jobs for reminders  
 
 ---
 
-## 📂 Project Structure
-
-```plaintext
 ## 📂 Project Structure
 
 ```plaintext
@@ -86,7 +86,7 @@ Check out the live version of the **Habit Heatmap Tracker** here:
 
 *(I Replace the above link with My actual deployed URL — Render, Railway, when I hosted it.)*
 
-
+---
 
 
 ## ⚡ Installation (For Developers / CS50 Staff)
@@ -133,25 +133,31 @@ Once the project is installed and running, you can use it as follows:
 ## 🖼 Screenshots
 
 ### 1. Homepage / Landing Page
-![Homepage](/habit.jpeg)
+![Homepage](SS/S1.png)
 *Clean and simple landing page introducing the Habit Heatmap Tracker.*
 
 ---
 
 ### 2. User Registration & Login
-![Register](SS/images/habit.jpeg)
+![Register](SS/s2.jpg)
+*Secure user registration and login system with hashed passwords.*
+
+---
+
+### 2. User  Login
+![Register](SS/s3.jpg)
 *Secure user registration and login system with hashed passwords.*
 
 ---
 
 ### 3. Dashboard – Heatmap View
-![Dashboard](SS/images/habit.jpeg)
+![Dashboard](SS/S6.png)
 *Colorful heatmap visualization showing daily habit progress.*
 
 ---
 
 ### 4. Add & Manage Habits
-![Add Habits](SS/habit.jpeg)
+![Add Habits](SS/F.jpg)
 *Easily add new habits and track them over time.*
 
 ---
